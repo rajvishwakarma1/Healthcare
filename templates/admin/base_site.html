@@ -1,0 +1,27 @@
+{% extends "admin/base_site.html" %}
+{% load static i18n %}
+
+{# Bottom-centered label for admin pages #}
+{% block extrastyle %}
+	{{ block.super }}
+	<style>
+		.wb-footer-label {
+			position: fixed;
+			left: 0;
+			right: 0;
+			bottom: 16px;
+			display: flex;
+			justify-content: center;
+			pointer-events: none;
+			color: #555;
+			font-size: 16px;
+			font-weight: 500;
+			z-index: 1000;
+		}
+	</style>
+{% endblock %}
+
+{% block footer %}
+	{{ block.super }}
+	<div class="wb-footer-label">WhatBytes Assignment</div>
+{% endblock %}
